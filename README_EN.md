@@ -6,7 +6,7 @@ A native clipboard manager for Windows, macOS, and Linux. Search local history, 
 
 ## Quick start
 
-Press `Alt+C` in the target app, type to search, select with `↑` / `↓`, and press `Enter` to paste. Opening history from the tray only copies. Change bindings in **Settings → Shortcuts**.
+Press `Alt+C` in any app to open clipboard history, type to search, select with `↑` / `↓`, and press `Enter` to paste. Opening history from the tray only copies. Change bindings in **Settings → Shortcuts**.
 
 | Task | How |
 | --- | --- |
